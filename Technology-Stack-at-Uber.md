@@ -8,3 +8,6 @@ Backend components implemented in [Go ](https://www.tutorialspoint.com/go/index.
 [Amazon EMR](https://aws.amazon.com/emr/) provides a managed Hadoop framework 
 
 [Vertica](https://www.vertica.com/) is designed for use in data warehouses and other big data workloads where speed, scalability, simplicity, and openness are crucial to the success of analytics. 
+
+
+[Uber’s technical stack](http://www.computepatterns.com/824/ubers-technical-stack-architecture/)
