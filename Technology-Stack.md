@@ -17,8 +17,19 @@ To create Thrift service, one has to write Thrift files that describe it, genera
 * Hive
 ## Data Aggregation and Streaming
 * [Scribe](https://github.com/facebookarchive/scribe/wiki) --> [Sribe-HDFS](http://hadoopblog.blogspot.com/2009/06/hdfs-scribe-integration.html) --> HDFS --> MapReduce
+## HTTP Proxying 
+* [Varnish Cache](https://en.wikipedia.org/wiki/Varnish_(software))
+## Storage
+* [Haystack](https://code.facebook.com/posts/685565858139515/needle-in-a-haystack-efficient-storage-of-billions-of-photos/) - developed by Facebook --> bring low level optimization and append-only writes
+## Messages
+* Facebook uses its own architecture, persistent in HBase
+## Chat
+* Based on [Epoll](https://en.wikipedia.org/wiki/Epoll) server developed in Erlang and accessed using Thrift
 
-
-
+## Resources
+* 60,000 servers
+* 300 TB of data in Memcached
+* Hadoop and Hive cluster is made of 3000 servers 
+* 100 billion hits per day, 50 billion photos, 3 trillion objects cached, 130 TB of logs per day as of July 2010
 
 # Technology Stack at Uber
