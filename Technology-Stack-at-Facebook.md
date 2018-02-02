@@ -34,5 +34,3 @@ To create Thrift service, one has to write Thrift files that describe it, genera
 * 300 TB of data in Memcached
 * Hadoop and Hive cluster is made of 3000 servers 
 * 100 billion hits per day, 50 billion photos, 3 trillion objects cached, 130 TB of logs per day as of July 2010
-
-# Technology Stack at Uber
