@@ -4,3 +4,5 @@
 Backend components implemented in [Go ](https://www.tutorialspoint.com/go/index.htm) 1.9
 
 [Celery/Python](http://www.celeryproject.org/) is an asynchronous task queue/job queue based on distributed message passing.	It is focused on real-time operation, but supports scheduling as well.
+
+[Amazon EMR](https://aws.amazon.com/emr/) provides a managed Hadoop framework 
