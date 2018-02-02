@@ -6,3 +6,5 @@ Backend components implemented in [Go ](https://www.tutorialspoint.com/go/index.
 [Celery/Python](http://www.celeryproject.org/) is an asynchronous task queue/job queue based on distributed message passing.	It is focused on real-time operation, but supports scheduling as well.
 
 [Amazon EMR](https://aws.amazon.com/emr/) provides a managed Hadoop framework 
+
+[Vertica](https://www.vertica.com/) is designed for use in data warehouses and other big data workloads where speed, scalability, simplicity, and openness are crucial to the success of analytics. 
