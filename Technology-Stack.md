@@ -1,5 +1,6 @@
 # Technology Stack at Facebook
-[Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift)
+Facebook developed [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift) and contribute it to open source.
+
 
 
 
