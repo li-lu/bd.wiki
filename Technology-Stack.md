@@ -1,5 +1,5 @@
 # Technology Stack at Facebook
-
+![Architecture](https://blog.keen.io/architecture-of-giants-data-stacks-at-facebook-netflix-airbnb-and-pinterest-9b7cd881af54)
 
 Facebook developed [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift) and contribute it to open source.
 Thrift is written in C++, but can create code for a number of language. 
