@@ -1,4 +1,5 @@
 # Technology Stack at Facebook
+![Facebook Architecture](http://yanyuan.info/wp-content/uploads/2018/02/FacebookArchitecture.png)
 ![Facebook Architecture](http://yanyuan.info/wp-content/uploads/2018/02/FacebookPluginBackend.png)
 
 Facebook developed [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift) and contribute it to open source.
