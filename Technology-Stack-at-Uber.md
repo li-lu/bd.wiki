@@ -2,3 +2,5 @@
 
 [Jaeger](https://jaeger.readthedocs.io/en/latest/)  is a distributed tracing system released as open source by Uber Technologies. It is used for monitoring and troubleshooting microservices-based distributed system. 
 Backend components implemented in [Go ](https://www.tutorialspoint.com/go/index.htm) 1.9
+
+[Celery/Python](http://www.celeryproject.org/)
