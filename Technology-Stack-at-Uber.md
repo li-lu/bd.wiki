@@ -14,49 +14,43 @@ Backend components implemented in [Go ](https://www.tutorialspoint.com/go/index.
 
 Uber follows micro services architecture catering to mobile and web apps. Here goes the key technologies in the stack. Please visit the links given under references for comprehensive listing.
 
-APIs
-Multiple levels of APIs such as web, business layer.
-User interfacing APIs are primarily written in NodeJS.
-Mapping services provides ETA prediction, location auto complete, etc.
- Apps
+## APIs
+* Multiple levels of APIs such as web, business layer.
+* User interfacing APIs are primarily written in NodeJS.
+* Mapping services provides ETA prediction, location auto complete, etc.
+##  Apps
 
-Native mobile apps .
-Web – ReactJS based.
-Storage & analytcis
-Temporary data such as location information – Cassandra clusters.
-Permanent data such as trip information – Schemaless (In-house sustomization of MySql).
-Datawarehouse for analytics – Hadoop ecosystem.
-Redis for caching and queuing.
-Storm, splunk for analytics.
-Infrastructure
-Hybrid cloud leveraging multiple cloud providers and in-house data centers.
-Datacenter OS – Mesos.
-Containers – Docker run on Mesos.
-NGINX font ends the requests from users (SSL termination happens here).
-HAProxy for load balancing.
-Webserver based on ExpressJS.
-Log analytics
-Kafka clusters, archived in to hadoop warehouse.
-Searching and visualization – elastic search, Logstash and Kibana.
-Configuration Management
-Source code repos – Github for open source projects. Phabricator for in-house dev, code review, etc.
-Jenkins for continious integration.
-Puppet for configurations.
-APM (Applicaton Performance Monitoing)
-Nagios.
-Devops
-Terraform for provisioning (Infrastructure as code).
-Programming languages
-NodeJS
-Python
-Java
-Google Go.
+* Native mobile apps .
+* Web – ReactJS based.
+## Storage & analytcis
+* Temporary data such as location information – Cassandra clusters.
+* Permanent data such as trip information – Schemaless (In-house sustomization of MySql).
+* Datawarehouse for analytics – Hadoop ecosystem.
+* Redis for caching and queuing.
+* Storm, splunk for analytics.
+## Infrastructure
+* Hybrid cloud leveraging multiple cloud providers and in-house data centers.
+* Datacenter OS – Mesos.
+* Containers – Docker run on Mesos.
+* NGINX font ends the requests from users (SSL termination happens here).
+* HAProxy for load balancing.
+* Webserver based on ExpressJS.
+## Log analytics
+* Kafka clusters, archived in to hadoop warehouse.
+* Searching and visualization – elastic search, Logstash and Kibana.
+## Configuration Management
+* Source code repos – Github for open source projects. Phabricator for in-house dev, code review, etc.
+* Jenkins for continious integration.
+* Puppet for configurations.
+## APM (Applicaton Performance Monitoing)
+* Nagios.
+## Devops
+* Terraform for provisioning (Infrastructure as code).
+## Programming languages
+* NodeJS
+* Python
+* Java
+* Google Go.
 References
-https://eng.uber.com/tech-stack-part-one/
-https://eng.uber.com/tech-stack-part-two/
-Related posts
- Software Architecture and Software Design
- Write-up on scalable web architecture
- How Google Does Planet-Scale Engineering for Planet-Scale Infra
- The Dollar Shave Club Architecture
- Real-time message processing systems
+* https://eng.uber.com/tech-stack-part-one/
+* https://eng.uber.com/tech-stack-part-two/
